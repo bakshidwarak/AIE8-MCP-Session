@@ -61,12 +61,17 @@ To start the MCP server, you will need to add the following to your MCP Profile 
 
 > NOTE: To get to your MCP config. you can use the Command Pallete (CMD/CTRL+SHIFT+P) and select "View: Open MCP Settings" and replace the contents with the JSON blob below.
 
-```
+```json
 {
-    "mcpServers":  {
-        "mcp-server": {
-            "command" : "uv",
-            "args" : ["--directory", "/PATH/TO/REPOSITORY", "run", "server.py"]
+    "mcpServers": {
+        "aim-mcp-server": {
+            "command": "uv",
+            "args": [
+                "--directory",
+                "/Users/dwarak/code/AIE8-MCP-Session",
+                "run",
+                "server.py"
+            ]
         }
     }
 }

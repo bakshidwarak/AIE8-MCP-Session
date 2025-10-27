@@ -5,7 +5,8 @@ async def main():
     async with Client("server.py") as client:
         tools = await client.list_tools()
         print(f"Available tools: {tools}")
-        result = await client.call_tool("web_search", {"query": "What is the capital of France?"})
+        #result = await client.call_tool("web_search", {"query": "What is the capital of France?"})
+        result = await client.call_tool("get_metal_price", {"metal_name": "gold"})
         print(f"Result: {result}")
 
 if __name__ == "__main__":
